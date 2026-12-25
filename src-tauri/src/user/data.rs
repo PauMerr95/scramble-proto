@@ -10,24 +10,31 @@ pub enum OS {
     Windows,
     Mac
 }
-// Variants must match `themes` in src/app/types/layout_types.ts
+// Variants must match `themes` in src/app/types/layout_types.ts. Aliases keep configs with a
+// renamed or removed theme loading.
 #[derive(Debug, Serialize, Deserialize, Default, Clone, PartialEq)]
 pub enum Theme {
     #[default]
     DarkLime,
     Ocean,
-    Catpuccin,
+    #[serde(alias = "Catpuccin")]
+    Catppuccin,
     Material,
     Swagger,
     LightBlue,
     LightRed,
     LightGreen,
     Scramble,
-    HolyLight,
     Vampire,
     Doom,
+    #[serde(alias = "HolyLight")]
     Vanilla,
-    Tropical
+    Tropical,
+    ColorSafe,
+    ColorSafeLight,
+    NeonNoir,
+    RetroSunset,
+    HarborHaze
 }
 
 /// Installation-wide settings, persisted to `.config.toml`. Holds the API key, so it never
@@ -331,6 +338,19 @@ mod tests {
         assert_eq!(settings.api_key.as_deref(), Some("k"));
         assert_eq!(settings.api_key_updated_at, None);
         assert!(settings.work_dir.as_os_str().is_empty());
+    }
+
+    #[test]
+    fn loads_every_theme_name() {
+        let theme = |name: &str| parse_config(&format!("theme = \"{name}\"")).unwrap().theme;
+        for name in ["DarkLime", "Ocean", "Catppuccin", "Material", "Swagger",
+                     "LightBlue", "LightRed", "LightGreen", "Scramble", "Vampire",
+                     "Doom", "Vanilla", "Tropical", "ColorSafe", "ColorSafeLight",
+                     "NeonNoir", "RetroSunset", "HarborHaze"] {
+            assert_eq!(serde_json::to_value(theme(name)).unwrap(), name);
+        }
+        assert_eq!(theme("Catpuccin"), Theme::Catppuccin);
+        assert_eq!(theme("HolyLight"), Theme::Vanilla);
     }
 
     #[test]
