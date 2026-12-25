@@ -10,16 +10,13 @@ pub enum OS {
     Windows,
     Mac
 }
-// Variants must match `themes` in src/app/types/layout_types.ts. Aliases keep configs with a
-// renamed or removed theme loading.
+// Variants must match `themes` in src/app/types/layout_types.ts
 #[derive(Debug, Serialize, Deserialize, Default, Clone, PartialEq)]
 pub enum Theme {
     #[default]
     DarkLime,
     Ocean,
-    #[serde(alias = "Catpuccin")]
     Catppuccin,
-    #[serde(alias = "Material")]
     MaterialDeepOcean,
     Swagger,
     LightBlue,
@@ -28,7 +25,6 @@ pub enum Theme {
     Scramble,
     Vampire,
     Doom,
-    #[serde(alias = "HolyLight")]
     Vanilla,
     Tropical,
     ColorSafe,
@@ -350,9 +346,6 @@ mod tests {
                      "NeonNoir", "RetroSunset", "HarborHaze"] {
             assert_eq!(serde_json::to_value(theme(name)).unwrap(), name);
         }
-        assert_eq!(theme("Catpuccin"), Theme::Catppuccin);
-        assert_eq!(theme("Material"), Theme::MaterialDeepOcean);
-        assert_eq!(theme("HolyLight"), Theme::Vanilla);
     }
 
     #[test]

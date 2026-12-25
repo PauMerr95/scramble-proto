@@ -67,5 +67,8 @@ Components use only these variables, never hex values:
 - Icons draw in `currentColor`: set `color` on the element around them.
 
 Adding a theme: a block in `themes.scss`, the name in `themes` (`types/layout_types.ts`) and in `Theme`
-(`src-tauri/src/user/data.rs`, plus its test). Renaming or removing one needs a `#[serde(alias)]`, or saved
-configs stop loading. `types/themes.spec.ts` checks that blocks are complete and reach 4.5:1 contrast.
+(`src-tauri/src/user/data.rs`, plus its test). `types/themes.spec.ts` checks that blocks are complete and
+reach 4.5:1 contrast.
+
+Not yet enforced: renaming or removing a theme needs a `#[serde(alias)]`, or saved configs stop loading.
+Backwards compatibility doesn't have to be preserved at this stage.
