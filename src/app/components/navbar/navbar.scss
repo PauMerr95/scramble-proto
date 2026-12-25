@@ -6,8 +6,8 @@ nav {
     align-items: center;
     justify-content: start;
 
-    color:      var(--color-std-200, #E7FB9D);
-    background: var(--color-std-950, #1b2201);
+    color:      var(--text);
+    background: var(--surface);
 
     border-radius: 5px;
 }
@@ -32,12 +32,13 @@ li {
 }
 
 .navbar-icon.active {
-    background-color: var(--color-std-500, #C2F50A);
+    background-color: var(--primary);
+    color: var(--on-primary);
     opacity: 1;
 }
 
-.navbar-icon:hover {
-    background-color: var(--color-std-700, #4E6204);
-    color: var(--color-std-50, #F9FEE7);
+.navbar-icon:not(.active):hover {
+    background-color: var(--raised);
+    color: var(--text);
     cursor: pointer;
 }

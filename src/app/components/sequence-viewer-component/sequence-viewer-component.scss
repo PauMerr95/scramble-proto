@@ -8,8 +8,8 @@
     flex-direction: column;
     height: 100%;
     border-radius: 5px;
-    background: var(--color-std-1000, #090f0a);
-    color:      var(--color-std-200, #E7FB9D);
+    background: var(--canvas);
+    color:      var(--text);
     outline: none;
 }
 
@@ -17,9 +17,9 @@ kbd {
     display: inline-block;
     padding: 1px 4px;
 
-    background: var(--color-std-800, #4e6204);
-    border: 1px solid var(--color-std-600, #9bc408);
-    color:      var(--color-std-100, #f3fdce);
+    background: var(--raised);
+    border: 1px solid var(--secondary);
+    color:      var(--text);
 
     border-radius: 3px;
     font-family: inherit;
@@ -51,10 +51,10 @@ app-sequence-line {
 .scroll-viewport::-webkit-scrollbar { width: 6px; height: 6px; }
 .scroll-viewport::-webkit-scrollbar-track { background: transparent; }
 .scroll-viewport::-webkit-scrollbar-thumb { 
-    background: var(--color-std-950, #1B2201);
+    background: var(--raised);
     border-radius: 3px; }
 .scroll-viewport::-webkit-scrollbar-thumb:hover { 
-    background: var(--color-std-700, #749306);
+    background: var(--secondary);
 }
 
 .empty-hint {

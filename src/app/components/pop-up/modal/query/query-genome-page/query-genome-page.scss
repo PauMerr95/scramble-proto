@@ -10,17 +10,17 @@
     font-weight: bold;
     text-align: center;
 
-    background-color: var(--color-std-700, #749306);
-    border-top: 2px solid var(--color-std-400, #cef73b);
-    border-bottom: 2px solid var(--color-std-400, #cef73b);
+    background-color: var(--raised);
+    border-top: 2px solid var(--secondary);
+    border-bottom: 2px solid var(--secondary);
 }
 .query-subtitle-wrapper {
     width: 100%;
     text-align: center;
 
-    background-color: var(--color-std-700, #749306);
-    border-top: 2px dotted var(--color-std-400, #cef73b);
-    border-bottom: 2px dotted var(--color-std-400, #cef73b);
+    background-color: var(--raised);
+    border-top: 2px dotted var(--secondary);
+    border-bottom: 2px dotted var(--secondary);
 }
 
 .query-help-example {
@@ -36,11 +36,11 @@
 }
 
 .btn-query {
-  background-color: var(--color-std-900, #273102);
-  border: 2px solid var(--color-std-400, #cef72b);
+  background-color: var(--primary);
+  border: 2px solid var(--secondary);
   border-radius: 30px;
-  box-shadow: var(--color-std-400, #cef72b) 4px 4px 0 0;
-  color: var(--color-std-100, #f3fdce);
+  box-shadow: var(--secondary) 4px 4px 0 0;
+  color: var(--on-primary);
   cursor: pointer;
   display: inline-block;
   font-weight: 600;
@@ -55,12 +55,12 @@
 }
 
 .btn-query:hover {
-  color: var(--color-std-900, #273102);
-  background-color: var(--color-std-100, #f3fdce);
+  color: var(--on-secondary);
+  background-color: var(--secondary);
 }
 
 .btn-query:active {
-  box-shadow: var(--color-std-400, #cef72b) 2px 2px 0 0;
+  box-shadow: var(--secondary) 2px 2px 0 0;
   transform: translate(2px, 2px);
 }
 

@@ -1,3 +1,8 @@
+.Info    { --status: var(--status-info); }
+.Warn    { --status: var(--status-warn); }
+.Error   { --status: var(--status-error); }
+.Success { --status: var(--status-success); }
+
 .notification-wrapper{
     z-index: 9;
     opacity: 0.9;
@@ -6,6 +11,9 @@
     margin: 0 20px 0 0;
     padding: 4px;
     border-radius: 5px;
+    background-color: var(--surface);
+    border: 1px solid var(--status);
+    color:            var(--status);
     display: grid;
     grid-template-areas: 
         "icon message"
@@ -18,26 +26,6 @@
     animation-iteration-count: 1;
     animation-duration: 500ms;
     animation-fill-mode: forwards;
-}
-.notification-wrapper.Info{
-    background-color: var(--color-info-bg);
-    border: 1px solid var(--color-info-hl);
-    color:            var(--color-info-fg);
-}
-.notification-wrapper.Warn{
-    background-color: var(--color-warn-bg);
-    border: 1px solid var(--color-warn-hl);
-    color:            var(--color-warn-fg);
-}
-.notification-wrapper.Error{
-    background-color: var(--color-error-bg);
-    border: 1px solid var(--color-error-hl);
-    color:            var(--color-error-fg);
-}
-.notification-wrapper.Success{
-    background-color: var(--color-succ-bg);
-    border: 1px solid var(--color-succ-hl);
-    color:            var(--color-succ-fg);
 }
 .notification-wrapper.animation-exiting{
     animation-name: slide-out;
@@ -79,51 +67,15 @@
     width: 20px;
     height: 20px;
     border-radius: 5px;
+    background-color: var(--surface);
+    border: 1px solid var(--status);
+    color:            var(--status);
 }
 .btn-close:hover{
+    background-color: var(--status);
+    color:            var(--on-status);
     cursor: pointer;
 }
-.btn-close.Info{
-    background-color: var(--color-info-bg);
-    border: 1px solid var(--color-info-hl);
-    color:            var(--color-info-fg);
-}
-.btn-close.Info:hover{
-    background-color: var(--color-info-fg);
-    border: 1px solid var(--color-info-hl);
-    color:            var(--color-info-bg);
-}
-.btn-close.Warn{
-    background-color: var(--color-warn-bg);
-    border: 1px solid var(--color-warn-hl);
-    color:            var(--color-warn-fg);
-}
-.btn-close.Warn:hover{
-    background-color: var(--color-warn-fg);
-    border: 1px solid var(--color-warn-hl);
-    color:            var(--color-warn-bg);
-}
-.btn-close.Error{
-    background-color: var(--color-error-bg);
-    border: 1px solid var(--color-error-hl);
-    color:            var(--color-error-fg);
-}
-.btn-close.Error:hover{
-    background-color: var(--color-error-fg);
-    border: 1px solid var(--color-error-hl);
-    color:            var(--color-error-bg);
-}
-.btn-close.Success{
-    background-color: var(--color-succ-bg);
-    border: 1px solid var(--color-succ-hl);
-    color:            var(--color-succ-fg);
-}
-.btn-close.Success:hover{
-    background-color: var(--color-succ-fg);
-    border: 1px solid var(--color-succ-hl);
-    color:            var(--color-succ-bg);
-}
-
 span{
     text-wrap: wrap;
 }

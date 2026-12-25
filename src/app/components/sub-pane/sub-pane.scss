@@ -12,7 +12,7 @@
     border-radius: 5px;
 }
 .sub-pane.active {
-    border-color: var(--color-std-700, #749306);
+    border-color: var(--secondary);
 }
 
 .pane-number {
@@ -22,8 +22,8 @@
     z-index: 3;
     padding: 0 5px;
     border-radius: 3px;
-    background: var(--color-std-950, #1B2201);
-    color:      var(--color-std-100, #f9fee7);
+    background: var(--surface);
+    color:      var(--text);
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
     opacity: 0.6;
@@ -32,5 +32,5 @@
 }
 .sub-pane.active .pane-number {
     opacity: 1;
-    background: var(--color-std-800, #4e6204);
+    background: var(--raised);
 }
