@@ -19,7 +19,8 @@ pub enum Theme {
     Ocean,
     #[serde(alias = "Catpuccin")]
     Catppuccin,
-    Material,
+    #[serde(alias = "Material")]
+    MaterialDeepOcean,
     Swagger,
     LightBlue,
     LightRed,
@@ -343,13 +344,14 @@ mod tests {
     #[test]
     fn loads_every_theme_name() {
         let theme = |name: &str| parse_config(&format!("theme = \"{name}\"")).unwrap().theme;
-        for name in ["DarkLime", "Ocean", "Catppuccin", "Material", "Swagger",
+        for name in ["DarkLime", "Ocean", "Catppuccin", "MaterialDeepOcean", "Swagger",
                      "LightBlue", "LightRed", "LightGreen", "Scramble", "Vampire",
                      "Doom", "Vanilla", "Tropical", "ColorSafe", "ColorSafeLight",
                      "NeonNoir", "RetroSunset", "HarborHaze"] {
             assert_eq!(serde_json::to_value(theme(name)).unwrap(), name);
         }
         assert_eq!(theme("Catpuccin"), Theme::Catppuccin);
+        assert_eq!(theme("Material"), Theme::MaterialDeepOcean);
         assert_eq!(theme("HolyLight"), Theme::Vanilla);
     }
 

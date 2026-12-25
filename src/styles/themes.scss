@@ -97,26 +97,26 @@
     --seq-wildcard: #9399b2;
 }
 
-[data-theme="Material"] {
+[data-theme="MaterialDeepOcean"] {
     @include dark;
-    --canvas:       #141218;
-    --surface:      #211f26;
-    --raised:       #36343b;
-    --text:         #e6e0e9;
-    --text-muted:   #cac4d0;
+    --canvas:       #0f111a;
+    --surface:      #1a1c25;
+    --raised:       #2b3044;
+    --text:         #babed8;
+    --text-muted:   #8f93a2;
 
-    --primary:      #d0bcff;
+    --primary:      #80cbc4;
     --on-primary:   #0d0f0e;
-    --secondary:    #7b7090;
-    --on-secondary: #ffffff;
-    --accent:       #efb8c8;
+    --secondary:    #717cb4;
+    --on-secondary: #0d0f0e;
+    --accent:       #ffcc00;
     --on-accent:    #0d0f0e;
 
-    --seq-A:        #aef49f;
-    --seq-C:        #93d1ff;
-    --seq-G:        #daa937;
-    --seq-T:        #fda9bd;
-    --seq-wildcard: #9499a0;
+    --seq-A:        #c3e88d;
+    --seq-C:        #82aaff;
+    --seq-G:        #f78c6c;
+    --seq-T:        #ffb0cf;
+    --seq-wildcard: #8f93a2;
 }
 
 [data-theme="Swagger"] {

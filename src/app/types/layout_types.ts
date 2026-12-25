@@ -4,9 +4,9 @@ import { ButtonID, DropDownID, InputID, dropDownIDs } from "./util_types";
 
 // Names must match the blocks in src/styles/themes.scss and `Theme` in src-tauri/src/user/data.rs
 export const themes = [
-    "DarkLime", "Ocean", "Catppuccin", "Material", "Swagger", "LightBlue", "LightRed", "LightGreen",
-    "Scramble", "Vampire", "Doom", "Vanilla", "Tropical", "ColorSafe", "ColorSafeLight", "NeonNoir",
-    "RetroSunset", "HarborHaze",
+    "DarkLime", "Ocean", "Catppuccin", "MaterialDeepOcean", "Swagger", "LightBlue", "LightRed",
+    "LightGreen", "Scramble", "Vampire", "Doom", "Vanilla", "Tropical", "ColorSafe",
+    "ColorSafeLight", "NeonNoir", "RetroSunset", "HarborHaze",
 ] as const;
 export type Theme = typeof themes[number];
 
