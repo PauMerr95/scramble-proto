@@ -15,10 +15,10 @@ import { LayoutService } from '../../../services/layout-service';
   `,
   styles: `
   .btn {
-    background-color: var(--color-std-700, #749306);
-    border: 2px solid var(--color-std-400, #cef72b);
+    background-color: var(--primary);
+    border: 2px solid var(--secondary);
     border-radius: 10px;
-    color: var(--color-std-100, #f3fdce);
+    color: var(--on-primary);
     cursor: pointer;
     display: inline-block;
     font-weight: 300;
@@ -34,8 +34,8 @@ import { LayoutService } from '../../../services/layout-service';
   }
 
   .btn:hover {
-    color: var(--color-std-900, #273102);
-    background-color: var(--color-std-100, #f3fdce);
+    color: var(--on-secondary);
+    background-color: var(--secondary);
   }
 
   .btn:active {
@@ -46,8 +46,8 @@ import { LayoutService } from '../../../services/layout-service';
   }
 
   .btn.targeted {
-    box-shadow: 0  3px 10px 0 var(--color-std-600, #9bc408),
-                0 -3px 10px 0 var(--color-std-600, #9bc408);
+    box-shadow: 0  3px 10px 0 var(--secondary),
+                0 -3px 10px 0 var(--secondary);
   }
 
   @media (min-width: 768px) {

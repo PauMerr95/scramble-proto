@@ -15,9 +15,9 @@
 .cmd-panel {
     width: 70%;
     overflow: hidden;
-    background: var(--color-std-1000, #090f0a);
-    color:      var(--color-std-200, #E7FB9D);
-    border: 2px solid var(--color-std-400, #cef73b);
+    background: var(--canvas);
+    color:      var(--text);
+    border: 2px solid var(--secondary);
     border-radius: 5px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
     font-family: 'Shantell Sans', 'Ubuntu Mono', 'SF Mono', 'Consolas';
@@ -32,10 +32,11 @@
 }
 .icon {
     display: flex;
+    color: var(--accent);
 }
 .prefix {
     font-weight: 700;
-    color: var(--color-std-400, #cef73b);
+    color: var(--primary);
 }
 
 .cmd-input {
@@ -54,7 +55,7 @@
     list-style: none;
     margin: 0;
     padding: 6px 14px;
-    border-top: 1px solid var(--color-std-800, #4e6204);
+    border-top: 1px solid var(--secondary);
     max-height: 40vh;
     overflow-y: auto;
 
@@ -66,18 +67,18 @@
 }
 .hint-usage {
     min-width: 7rem;
-    color: var(--color-std-50, #f9fee7);
+    color: var(--text);
     font-family: 'JetBrains Mono', monospace;
 }
 .hint-desc {
-    color: var(--color-std-600, #9bc408);
+    color: var(--text-muted);
 }
 
 .cmd-footer {
     padding: 4px 14px;
-    border-top: 1px solid var(--color-std-800, #4e6204);
-    background: var(--color-std-950, #1B2201);
+    border-top: 1px solid var(--secondary);
+    background: var(--surface);
     font-family: 'Fira Sans';
     font-size: 11px;
-    color: var(--color-std-600, #9bc408);
+    color: var(--text-muted);
 }

@@ -5,8 +5,8 @@
     <div class="cmd-panel" (mousedown)="keepFocus($event)">
         <div class="cmd-prompt" [attr.data-mode]="mode">
             @switch (mode) {
-                @case ("Command") { <app-icon-command class="icon" svg_color="#e362f2"></app-icon-command> }
-                @case ("Search")  { <app-icon-search class="icon" svg_color="#94ff8c"></app-icon-search> }
+                @case ("Command") { <app-icon-command class="icon"></app-icon-command> }
+                @case ("Search")  { <app-icon-search class="icon"></app-icon-search> }
             }
             <span class="prefix">{{ mode === "Command" ? ":" : "/" }}</span>
             <input #cmdInput class="cmd-input" type="text"

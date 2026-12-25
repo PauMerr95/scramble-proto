@@ -5,7 +5,6 @@
             <app-icon-settings
                 id="Settings"
                 class="navbar-icon"
-                [svg_color]="handleSvgColor('Settings')"
                 [class.active]="activeIcon === 'Settings'"
                 (click)="toggleModal.emit('Settings')">
             </app-icon-settings>
@@ -14,7 +13,6 @@
             <app-icon-folder
                 id="Files"
                 class="navbar-icon"
-                [svg_color]="handleSvgColor('Files')"
                 [class.active]="activeIcon === 'Files'"
                 (click)="toggleModal.emit('Files')">
             </app-icon-folder>
@@ -22,7 +20,6 @@
             <app-icon-db-search 
                 id="Query"
                 class="navbar-icon"
-                [svg_color]="handleSvgColor('Query')"
                 [class.active]="activeIcon === 'Query'"
                 (click)="toggleModal.emit('Query')">
             </app-icon-db-search>
