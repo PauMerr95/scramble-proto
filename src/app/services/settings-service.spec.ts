@@ -51,6 +51,16 @@ describe('SettingsService', () => {
     expect(service.saved().theme).toBe("DarkLime");
   });
 
+  it('applies the draft theme to the document and restores the saved one on revert', async () => {
+    const applied = () => { TestBed.tick(); return document.documentElement.dataset['theme']; };
+    await service.init();
+    expect(applied()).toBe("Ocean");
+    service.draftTheme.set("Doom");
+    expect(applied()).toBe("Doom");
+    service.revert();
+    expect(applied()).toBe("Ocean");
+  });
+
   it('tracks dirty sections and reverts the draft', async () => {
     await service.init();
     service.draftTheme.set("Doom");
