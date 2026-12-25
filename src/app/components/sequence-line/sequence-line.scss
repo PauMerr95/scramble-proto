@@ -39,12 +39,11 @@
 }
 
 
-.base-A { color: var(--seq-A) ;}
+.base-A { color: var(--seq-A); }
 .base-T { color: var(--seq-T); }
 .base-G { color: var(--seq-G); }
 .base-C { color: var(--seq-C); }
-.base-N { color: var(--seq-N); }
-.base-other { color: var(--seq-other); }
+.base-wildcard { color: var(--seq-wildcard); }
 
 /* Cursor */
 .cursor-normal {
