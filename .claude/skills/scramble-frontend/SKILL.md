@@ -55,3 +55,20 @@ Much of the UI will change. These parts stay:
 
 - `npx ng test --watch=false [--include <spec>]`. Vitest globals; use `TestBed.tick()` to run root effects (e.g. record auto-select) and `vi.waitFor` for the async window/edit pipeline.
 - Test windowing and edit logic at the service level against the fake store. jsdom doesn't lay out the virtual-scroll viewport.
+
+## Themes
+
+`src/styles/themes.scss` has one `[data-theme="..."]` block per theme (roles are explained at its top).
+Components use only these variables, never hex values:
+- `--canvas` is the sequence area; `--surface` bars and modals; `--raised` inputs, hover, inactive tabs.
+- `--primary` marks the one active thing, `--secondary` borders and focus glow, `--accent` the cursor.
+  Text on such a fill uses the matching `--on-*`.
+- `--seq-*` only colors sequence letters. `U` uses `--seq-T`; every other non-ACGT code `--seq-wildcard`.
+- Icons draw in `currentColor`: set `color` on the element around them.
+
+Adding a theme: a block in `themes.scss`, the name in `themes` (`types/layout_types.ts`) and in `Theme`
+(`src-tauri/src/user/data.rs`, plus its test). `types/themes.spec.ts` checks that blocks are complete and
+reach 4.5:1 contrast.
+
+Not yet enforced: renaming or removing a theme needs a `#[serde(alias)]`, or saved configs stop loading.
+Backwards compatibility doesn't have to be preserved at this stage.

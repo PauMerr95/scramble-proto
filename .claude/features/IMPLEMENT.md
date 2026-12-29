@@ -23,8 +23,8 @@
        absolute base offsets, so a highlight is a begin/end range mapped onto each rendered line.
 8. [ ] Complete file/folder feature that allows user to display a filetree in a modal to choose files instead of running :e [path]
        e: without a path argument should also open the modal.
-9. [ ] Apply the selected theme (CSS variables / `data-theme` on `<html>`). Settings (task 3) only
-       stores and selects it.
+9. [x] Apply the selected theme (CSS variables / `data-theme` on `<html>`). Color roles and palettes:
+       `src/styles/themes.scss`.
 
 ## Backend
 

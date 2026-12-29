@@ -7,18 +7,15 @@
             (click)="selectSection(section)">
                 @switch (section) {
                     @case ("Scramble") {
-                        <app-icon-scramble-settings class="section-icon"
-                        [svg_color]="activeSection() === section ? '#1f2937' : '#FAF0E6'">
+                        <app-icon-scramble-settings class="section-icon">
                         </app-icon-scramble-settings>
                     }
                     @case ("Appearance") {
-                        <app-icon-appearance-settings class="section-icon"
-                        [svg_color]="activeSection() === section ? '#1f2937' : '#FAF0E6'">
+                        <app-icon-appearance-settings class="section-icon">
                         </app-icon-appearance-settings>
                     }
                     @case ("NCBI") {
-                        <app-icon-ncbi-settings class="section-icon"
-                        [svg_color]="activeSection() === section ? '#1f2937' : '#FAF0E6'">
+                        <app-icon-ncbi-settings class="section-icon">
                         </app-icon-ncbi-settings>
                     }
                 }

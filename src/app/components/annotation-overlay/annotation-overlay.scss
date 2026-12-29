@@ -16,9 +16,9 @@
     pointer-events: auto;
 
     /* very light transparency: the sequence shows through a little */
-    background: color-mix(in srgb, var(--color-std-950, #1B2201) 88%, transparent);
-    color:      var(--color-std-100, #f9fee7);
-    border-left: 1px solid var(--color-std-700, #749306);
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    color:      var(--text);
+    border-left: 1px solid var(--secondary);
     font-family: 'JetBrains Mono', monospace;
     font-size: 11px;
 
@@ -27,7 +27,7 @@
 .side-left {
     left: 0;
     border-left: none;
-    border-right: 1px solid var(--color-std-700, #749306);
+    border-right: 1px solid var(--secondary);
 }
 .side-right { left: 50%; }
 

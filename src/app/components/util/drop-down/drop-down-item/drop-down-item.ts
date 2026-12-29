@@ -28,17 +28,18 @@ import { Component, input, output, effect, viewChild, ElementRef } from '@angula
       pointer-events: all;
       padding: 0 6px 0 6px;
 
-      color: var(--color-std-100, #f3fdce);
-      border-bottom: 1px dashed var(--color-std-200, #e7fb9d);
-      background: var(--color-std-900, #273102);
+      color: var(--text);
+      border-bottom: 1px dashed var(--secondary);
+      background: var(--raised);
     }
     div:hover{
       cursor: pointer;
-      background-color: var(--color-std-100, #f3fdce);
-      color: var(--color-std-800, #4e6204);
+      background-color: var(--secondary);
+      color: var(--on-secondary);
     }
     div.targeted {
-      background-image: linear-gradient(to top, var(--color-std-600, #9bc408), var(--color-std-800, #4e6204));
+      background-color: var(--primary);
+      color: var(--on-primary);
     }
   `,
 })

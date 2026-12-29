@@ -12,11 +12,11 @@
 .section-title {
     font-size: large;
     font-weight: bold;
-    border-bottom: 2px solid var(--color-std-400, #cef73b);
+    border-bottom: 2px solid var(--secondary);
 }
 .section-hint {
     font-size: 11px;
-    color: var(--color-std-300, #dbf96c);
+    color: var(--text-muted);
 }
 .info-segment-wrapper {
     display: grid;
@@ -24,9 +24,9 @@
     gap: 4px;
     padding: 2px 4px;
     font-size: 11px;
-    background-color: var(--color-std-700, #749306);
-    border-top: 1px dashed var(--color-std-400, #cef73b);
-    border-bottom: 1px dashed var(--color-std-400, #cef73b);
+    background-color: var(--raised);
+    border-top: 1px dashed var(--secondary);
+    border-bottom: 1px dashed var(--secondary);
     border-radius: 5px;
 }
 .info-segment-label {
@@ -39,8 +39,8 @@
     word-break: break-all;
 }
 .targeted {
-    box-shadow: 0  3px 10px 0 var(--color-std-600, #9bc408),
-                0 -3px 10px 0 var(--color-std-600, #9bc408);
+    box-shadow: 0  3px 10px 0 var(--secondary),
+                0 -3px 10px 0 var(--secondary);
 }
 .field {
     display: flex;

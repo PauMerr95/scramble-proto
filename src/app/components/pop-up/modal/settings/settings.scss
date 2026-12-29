@@ -13,7 +13,7 @@
     flex-direction: column;
     gap: 6px;
     padding-right: 10px;
-    border-right: 2px solid var(--color-std-800, #4e6204);
+    border-right: 2px solid var(--secondary);
 }
 .settings-section {
     display: flex;
@@ -23,25 +23,25 @@
     padding: 0 8px;
     border: 2px solid transparent;
     border-radius: 0.6em;
-    background-color: var(--color-std-950, #1b2201);
-    color: var(--color-std-50);
+    background-color: var(--surface);
+    color: var(--text);
     font-family: 'Fira Sans';
     font-size: 14px;
     text-align: left;
     cursor: pointer;
 }
 .settings-section:hover {
-    background: var(--color-std-600, #9bc408);
+    background: var(--raised);
 }
 .settings-section.active {
-    background-color: #FAF0E6;
-    color: #1f2937;
-    border-color: var(--color-std-600, #C2F50A);
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border-color: var(--secondary);
 }
 .settings-section.targeted {
-    box-shadow: 0  5px 5px 0px var(--color-std-600, #9bc408),
-                0 -5px 5px 0px var(--color-std-600, #9bc408);
-    border-color: var(--color-std-500);
+    box-shadow: 0  5px 5px 0px var(--secondary),
+                0 -5px 5px 0px var(--secondary);
+    border-color: var(--primary);
 }
 .section-icon {
     display: flex;
@@ -53,10 +53,10 @@
     flex: 1;
 }
 .dirty-marker {
-    color: var(--color-std-500, #c2f50a);
+    color: var(--primary);
 }
 .settings-section.active .dirty-marker {
-    color: var(--color-std-800, #4e6204);
+    color: inherit;
 }
 .settings-save {
     margin-top: auto;

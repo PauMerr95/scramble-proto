@@ -13,11 +13,12 @@
     height: 35px;
     padding: 0.2em;
     border: none;
-    background-color: var(--color-std-950, #1b2201);
+    color: var(--text);
+    background-color: var(--surface);
     border-radius: 0.6em;
 }
 .query-button:hover {
-    background: var(--color-std-600, #9bc408);
+    background: var(--raised);
     cursor: pointer;
 }
 .query-icon {
@@ -30,11 +31,12 @@
     object-fit: cover;
 }
 .query-button.active{
-    background-color: #FAF0E6;
-    border: 2px solid var(--color-std-600, #C2F50A);
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border: 2px solid var(--secondary);
 } 
 .query-button.targeted{
-    box-shadow: 0  5px 5px 0px var(--color-std-600, #9bc408),
-                0 -5px 5px 0px var(--color-std-600, #9bc408);
-    border: 2px solid var(--color-std-500);
+    box-shadow: 0  5px 5px 0px var(--secondary),
+                0 -5px 5px 0px var(--secondary);
+    border: 2px solid var(--primary);
 }

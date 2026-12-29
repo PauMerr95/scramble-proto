@@ -1,4 +1,4 @@
-import { computed, signal, Injectable } from '@angular/core';
+import { computed, effect, signal, Injectable } from '@angular/core';
 import { invoke } from '@tauri-apps/api/core';
 import { ApiKeyStatus, defaultSettingsInfo, SettingsDraft, SettingsInfo } from '../types/data_types';
 import { SettingsSection, Theme } from '../types/layout_types';
@@ -25,6 +25,11 @@ export class SettingsService {
     return dirty;
   });
   readonly dirty = computed(() => this.dirtySections().size > 0);
+
+  constructor() {
+    // The draft, not the saved theme: picking one previews it, reverting restores the saved one.
+    effect(() => { document.documentElement.dataset['theme'] = this.draftTheme(); });
+  }
 
   //INFO: init must be called in app bootstrap.
   async init(): Promise<void> {

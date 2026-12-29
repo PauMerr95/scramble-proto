@@ -35,7 +35,7 @@
     background: transparent;
     touch-action: none;
 }
-.divider:hover { background: var(--color-std-700, #749306); }
+.divider:hover { background: var(--secondary); }
 .col-divider {
     width: 6px;
     transform: translateX(-50%);

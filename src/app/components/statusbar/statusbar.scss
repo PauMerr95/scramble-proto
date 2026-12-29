@@ -3,8 +3,8 @@
     align-items: center;
     gap: 16px;
     padding: 5px 12px;
-    background: var(--color-std-950, #1B2201);
-    color:      var(--color-std-200, #E7FB9D);
+    background: var(--surface);
+    color:      var(--text);
     font-family: 'JetBrains Mono', monospace;
     font-size: 11px;
     user-select: none;
@@ -20,18 +20,18 @@
     font-size: 10px;
     text-transform: uppercase;
 }
-.mode-badge[data-mode="Normal"]  { background-color: #38C0FF; color: black;}
-.mode-badge[data-mode="Insert"]  { background-color: #adff2f; color: black;}
-.mode-badge[data-mode="Replace"] { background-color: #FF9999; color: black;}
-.mode-badge[data-mode="Visual"]  { background-color: #E29BE9; color: black;}
+.mode-badge[data-mode="Normal"]  { background-color: var(--primary); color: var(--on-primary); }
+.mode-badge[data-mode="Insert"]  { background-color: var(--accent); color: var(--on-accent); }
+.mode-badge[data-mode="Replace"] { background-color: var(--status-error); color: var(--on-status); }
+.mode-badge[data-mode="Visual"]  { background-color: var(--secondary); color: var(--on-secondary); }
 
 .pane-badge {
     padding: 0 6px;
     border-radius: 3px;
     font-weight: 700;
     font-size: 10px;
-    background: var(--color-std-800, #4e6204);
-    color:      var(--color-std-100, #f3fdce);
+    background: var(--raised);
+    color:      var(--text);
 }
 
 .leader-badge {
@@ -39,12 +39,12 @@
     border-radius: 3px;
     font-weight: 700;
     font-size: 10px;
-    background-color: #ffe563;
-    color: black;
+    background-color: var(--status-warn);
+    color: var(--on-status);
 }
 
 .header-label {
-    color: var(--color-std-100, #f9fee7);
+    color: var(--text);
     font-size: 10px;
     max-width: 320px;
     overflow: hidden;
@@ -60,6 +60,6 @@
     gap: 4px;
 }
 .stat-value {
-    color: var(--color-std-100, #f9fee7);
+    color: var(--text);
     font-weight: 600;
 }

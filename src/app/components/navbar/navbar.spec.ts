@@ -3,18 +3,11 @@ import { IconSettings } from '../icons/icon-settings';
 import { IconFolder } from '../icons/folder';
 import { IconSearchDB } from '../icons/db_search';
 import { Navbar } from './navbar';
-import { Component, Input } from '@angular/core';
-import { Color } from '../../types/main_types';
+import { Component } from '@angular/core';
 
-@Component({ selector: 'app-icon-settings', template: '', standalone: true}) class MockIconSettings {
-  @Input() svg_color: Color = '#FAF0E6';
-}
-@Component({ selector: 'app-icon-folder', template: '', standalone: true}) class MockIconFolder {
-  @Input() svg_color: Color = '#FAF0E6';
-}
-@Component({ selector: 'app-icon-db-search', template: '', standalone: true}) class MockIconSearchDB {
-  @Input() svg_color: Color = '#FAF0E6';
-}
+@Component({ selector: 'app-icon-settings', template: '', standalone: true}) class MockIconSettings {}
+@Component({ selector: 'app-icon-folder', template: '', standalone: true}) class MockIconFolder {}
+@Component({ selector: 'app-icon-db-search', template: '', standalone: true}) class MockIconSearchDB {}
 
 describe('Navbar', () => {
   let component: Navbar;

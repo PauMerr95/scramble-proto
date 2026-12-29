@@ -30,4 +30,12 @@ describe('SequenceLine', () => {
     expect(cursors[0].textContent).toBe('G');
     expect(cursors[0].classList).toContain('cursor-insert');
   });
+
+  it('colors U like T and every other code as a wildcard', async () => {
+    fixture.componentRef.setInput('line', 'TUuNR-');
+    await fixture.whenStable();
+    const bases: HTMLElement[] = Array.from(fixture.nativeElement.querySelectorAll('.line-content span'));
+    expect(bases.map(base => base.className)).toEqual(
+      ['base-T', 'base-T', 'base-T', 'base-wildcard', 'base-wildcard', 'base-wildcard']);
+  });
 });

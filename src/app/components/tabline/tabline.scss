@@ -9,8 +9,8 @@
     gap: 12px;
     padding: 4px 6px;
     border-radius: 5px;
-    background: var(--color-std-950, #1B2201);
-    color:      var(--color-std-200, #E7FB9D);
+    background: var(--surface);
+    color:      var(--text);
     font-family: 'JetBrains Mono', monospace;
     font-size: 11px;
     user-select: none;
@@ -27,7 +27,7 @@
 }
 .tabs::-webkit-scrollbar { height: 3px; }
 .tabs::-webkit-scrollbar-thumb {
-    background: var(--color-std-700, #749306);
+    background: var(--raised);
     border-radius: 2px;
 }
 
@@ -42,17 +42,17 @@
     cursor: pointer;
 }
 .tab:hover {
-    background: var(--color-std-900, #374503);
+    background: var(--raised);
 }
 /* Shown in a pane. */
 .tab.shown {
-    background: var(--color-std-800, #4e6204);
-    color:      var(--color-std-100, #f3fdce);
+    background: var(--raised);
+    color:      var(--text);
 }
 /* Shown in the active pane: inverted, like the active navbar icon. */
 .tab.active {
-    background: var(--color-std-500, #C2F50A);
-    color:      var(--color-std-1000, #090f0a);
+    background: var(--primary);
+    color:      var(--on-primary);
     font-weight: 600;
 }
 
@@ -60,7 +60,7 @@
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #FF9999;
+    background: currentColor;
 }
 
 .tab-close {
@@ -76,14 +76,14 @@
 }
 .tab-close:hover {
     opacity: 1;
-    background: var(--color-std-700, #749306);
-    color:      var(--color-std-50, #F9FEE7);
+    background: var(--surface);
+    color:      var(--text);
 }
 
 .toolbar-hint {
     flex-shrink: 0;
     padding-right: 6px;
-    color:      var(--color-std-100, #f9fee7);
+    color:      var(--text-muted);
     font-size: 10px;
 }
 @container (max-width: 720px) {
@@ -94,9 +94,9 @@ kbd {
     display: inline-block;
     padding: 1px 4px;
 
-    background: var(--color-std-800, #4e6204);
-    border: 1px solid var(--color-std-600, #9bc408);
-    color:      var(--color-std-100, #f3fdce);
+    background: var(--raised);
+    border: 1px solid var(--secondary);
+    color:      var(--text);
 
     border-radius: 3px;
     font-family: inherit;

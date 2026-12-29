@@ -10,17 +10,17 @@
     font-weight: bold;
     text-align: center;
 
-    background-color: var(--color-std-700, #749306);
-    border-top: 2px solid var(--color-std-400, #cef73b);
-    border-bottom: 2px solid var(--color-std-400, #cef73b);
+    background-color: var(--raised);
+    border-top: 2px solid var(--secondary);
+    border-bottom: 2px solid var(--secondary);
 }
 .info-segment-wrapper{
     display: flex;
     justify-content: start;
     width: 100%;
-    background-color: var(--color-std-700, #749306);
-    border-top: 1px solid var(--color-std-400, #cef73b);
-    border-bottom: 1px solid var(--color-std-400, #cef73b);
+    background-color: var(--raised);
+    border-top: 1px solid var(--secondary);
+    border-bottom: 1px solid var(--secondary);
 
     padding: 10px 0 10px 0;
 }

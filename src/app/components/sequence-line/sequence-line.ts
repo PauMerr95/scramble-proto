@@ -50,7 +50,8 @@ function baseClass(base: string): string {
     case 'A': return 'base-A';
     case 'G': return 'base-G';
     case 'C': return 'base-C';
-    case 'T': return 'base-T';
+    case 'T':
+    case 'U': return 'base-T';   // RNA
     default: return 'base-wildcard';
   }
 }

@@ -44,6 +44,8 @@ key-source precedence, TOML round-trip, old/partial configs; `tests/ipc.rs` cove
 
 **`SettingsService`** (`services/settings-service.ts`, `init` in `provideAppInitializer`):
 - `saved` (read-only `SettingsInfo`), writable `draftTheme` / `draftWorkDir` for direct binding.
+- An effect sets `data-theme` on `<html>` from `draftTheme`, so picking a theme previews it and
+  `revert()` restores the saved one.
 - `dirtySections` (`Appearance` for theme, `Scramble` for work dir) and `dirty`.
 - `save()` rejects with the backend message; `revert()` resets the draft;
   `setApiKey` / `clearApiKey` patch only `saved().apiKey`. The key is never kept in a signal.
@@ -61,7 +63,7 @@ key-source precedence, TOML round-trip, old/partial configs; `tests/ipc.rs` cove
 - Enter is handled in `LayoutService.handleEnter`, `case "Settings"`: on a section it moves into
   the sub-grid; otherwise it triggers the button / drop down / input.
 - Icons: `icon-settings` (navbar gear), `icon-scramble-settings`, `icon-appearance-settings`,
-  `icon-ncbi-settings`; all take `svg_color`.
+  `icon-ncbi-settings`; all draw in `currentColor`.
 
 **Unsaved-changes guard** (`LayoutService._mayLeaveSettings`, used by `toggleModal`,
 `closeModal`, `closeAllModals`): leaving with `dirty()` warns once
@@ -72,5 +74,4 @@ Opening a modal or pressing Enter inside Settings disarms it.
 
 ## Not done yet
 
-Applying the theme (IMPLEMENT.md task 9; only the dropdown and persistence exist), a native folder
-picker for the work dir, OS keyring for the key, using `lastSessionPath`.
+A native folder picker for the work dir, OS keyring for the key, using `lastSessionPath`.

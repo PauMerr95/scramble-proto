@@ -28,8 +28,7 @@ import { DropDownOptionLocation, GridInjection } from '../../../types/layout_typ
       <span>{{ activeOption() }}</span>
       <app-icon-caret-down
       class="caret-down"
-      [class.active]="isOpen()"
-      [svg_color]="'#FAF0E6'"></app-icon-caret-down>
+      [class.active]="isOpen()"></app-icon-caret-down>
     </div>
 
     @if (isOpen()) {
@@ -74,19 +73,19 @@ import { DropDownOptionLocation, GridInjection } from '../../../types/layout_typ
       width: 1em;
     }
     &::-webkit-scrollbar-track {
-      -webkit-box-shadow: inset 0 0 6px var(--color-std-1000, #090f0a);
+      -webkit-box-shadow: inset 0 0 6px var(--secondary);
     }
     &::-webkit-scrollbar-thumb {
       border-radius: 2px;
-      background-color: var(--color-std-500, #c2f50a);
+      background-color: var(--primary);
     }
   }
   .option-list {
     display: grid;
     grid-auto-columns: auto;
 
-    border-left:  1px solid var(--color-std-200, #e7fb9d);
-    border-right: 1px solid var(--color-std-200, #e7fb9d);
+    border-left:  1px solid var(--secondary);
+    border-right: 1px solid var(--secondary);
   }
   .DD-active-option{
     width: calc(100% - 1em);
@@ -99,11 +98,11 @@ import { DropDownOptionLocation, GridInjection } from '../../../types/layout_typ
     padding-left: 10px;
     padding-right: 5px;
     align-items: center;
-    border: 1px solid var(--color-std-500, #c2f50a);
+    border: 1px solid var(--secondary);
 
-    background-color: var(--color-std-900, #273102);
+    background-color: var(--raised);
     border-radius: 10px;
-    color: var(--color-std-100, #f3fdce);
+    color: var(--text);
     line-height: 25px;
 
     font-weight: 300;
@@ -115,12 +114,12 @@ import { DropDownOptionLocation, GridInjection } from '../../../types/layout_typ
     pointer-events: all;
   }
   .DD-active-option.targeted {
-    box-shadow: 0  3px 10px 0 var(--color-std-600, #9bc408),
-                0 -3px 10px 0 var(--color-std-600, #9bc408);
+    box-shadow: 0  3px 10px 0 var(--secondary),
+                0 -3px 10px 0 var(--secondary);
   }
   .DD-active-option:hover {
-    background-color: var(--color-std-100, #f3fdce);
-    color: var(--color-std-800, #4e6204);
+    background-color: var(--secondary);
+    color: var(--on-secondary);
   }
   .DD-active-option.pseudoactive {
     transform: translate(2px, 2px);
